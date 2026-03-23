@@ -14,6 +14,7 @@ public class RewardsApplication {
      * @param args runtime arguments
      */
     public static void main(String[] args) {
+        
         SpringApplication.run(RewardsApplication.class, args);
     }
 }
